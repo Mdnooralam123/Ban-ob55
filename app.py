@@ -102,7 +102,7 @@ def build_majorlogin(tok, open_id, p_type):
     m.event_time = str(datetime.now())[:-7]
     m.game_name = "free fire"
     m.platform_id = p_type
-    m.client_version = "1.120.1"
+    m.client_version = "1.135.4"
     m.system_software = "Android OS 9 / API-28"
     m.system_hardware = "Handheld"
     m.telecom_operator = "Verizon"
